@@ -1,18 +1,23 @@
-# Matheus Santos
-
-**Processor Architecture · Low-Level Programming · Systems Research**
-
-Interested in processor architecture, operating system internals, reverse engineering and hardware-assisted virtualization.
-
-## Projects
-
-- [NtHadouken](https://github.com/int2Eh/NtHadouken) — Windows internals and kernel research.
-
-## Technical Interests
-
-AMD64 · x86-64 · ARM64 · CPU Architecture · Assembly · Windows Internals · FreeBSD · Hypervisors · Reverse Engineering
-
-## Writing
-
-- [Medium](https://medium.com/@int2Eh)
-- [LinkedIn](https://www.linkedin.com/in/int2eh/)
+<div align="center">
+ 
+```
+ _________________________________
+/ This cow has read more CPU      \
+\ manuals than you.               /
+ ---------------------------------
+        \   ^__^
+         \  (oo)\_______
+            (__)\       )\/\
+                ||----w |
+                ||     ||
+```
+ 
+# `_int2Eh`
+ 
+**Don't ask me stupid questions. Have a doubt? Research it.**
+ 
+*Ctrl+C, Ctrl+V is not a personality.*
+ 
+*"ChatGPT, write me a hypervisor." Cool. Enjoy your triple fault.*
+ 
+</div>
